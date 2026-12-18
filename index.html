@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Built Space — Architecture · Interiors · Execution</title>
+<meta name="claude:search" content="Marketing site for Built Space, an architecture and interior design studio. Visitors scroll through a full-screen photographic hero, the studio statement, services, a sideways-scrolling gallery of projects, the process and a contact form. Dark cinematic look with an oversized Didone serif headline, an italic counterpart word and heavy scroll animation. Similar to a high-end architecture firm landing page.">
+<meta name="description" content="Built Space designs spaces with purpose. Architecture, interiors and execution — turning ideas into timeless spaces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate icon" href="assets/logo-original.jpg">
+<link rel="apple-touch-icon" href="assets/logo-original.jpg">
+<meta name="theme-color" content="#101217">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Built Space — Architecture · Interiors · Execution">
+<meta property="og:description" content="Designing spaces with purpose. Turning ideas into timeless spaces.">
+<meta property="og:image" content="assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ░░ PRELOADER ░░ -->
+<div class="loader" id="loader">
+  <div class="loader__inner">
+    <div class="loader__mark"><span class="mark mark--xl"><b>built</b>space<i>.</i></span></div>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+  </div>
+  <div class="loader__count"><span id="loaderNum">00</span></div>
+  <div class="loader__panel"></div>
+</div>
+
+<!-- ░░ UI CHROME ░░ -->
+<div class="cursor" id="cursor"><span class="cursor__label"></span></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="grain"></div>
+<div class="progress"><i id="progressBar"></i></div>
+
+<header class="nav" id="nav">
+  <nav class="nav__pills">
+    <a href="#top" class="pill is-on" data-link>Home</a>
+    <a href="#studio" class="pill" data-link>About</a>
+    <a href="#work" class="pill" data-link>Projects</a>
+    <a href="#process" class="pill" data-link>Process</a>
+    <a href="#services" class="pill" data-link>Services</a>
+  </nav>
+
+  <a class="nav__logo" href="#top" data-cursor="home" aria-label="Built Space — home">
+    <span class="mark mark--badge"><b>built</b>space<i>.</i></span>
+  </a>
+
+  <div class="nav__right">
+    <a href="#contact" class="nav__link" data-link>Contact</a>
+    <a href="#contact" class="nav__cta" data-magnetic data-cursor="let's talk">Start a project <i>→</i></a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <div class="menu__list">
+    <a href="#work" data-menu-link><em>01</em>Work</a>
+    <a href="#services" data-menu-link><em>02</em>Services</a>
+    <a href="#process" data-menu-link><em>03</em>Process</a>
+    <a href="#studio" data-menu-link><em>04</em>Studio</a>
+    <a href="#contact" data-menu-link><em>05</em>Contact</a>
+  </div>
+  <a class="menu__mark" href="#top" data-menu-link aria-label="Built Space — home"><span class="mark mark--xl"><b>built</b>space<i>.</i></span></a>
+  <div class="menu__meta">
+    <p>Designing spaces with purpose.</p>
+    <a href="https://www.instagram.com/builts_pace" target="_blank" rel="noopener">Instagram ↗</a>
+  </div>
+</div>
+
+<main id="smooth-content">
+<span id="top"></span>
+
+<!-- ░░ HERO ░░ -->
+<section class="hero">
+  <figure class="hero__media" data-parallax-wrap>
+    <picture>
+      <source media="(max-width:900px)" srcset="assets/web/h-dusk-tall-p.webp">
+      <img src="assets/web/h-dusk-wide.webp" alt="Modern luxury home at dusk with lit interiors and pool" data-parallax="-8">
+    </picture>
+  </figure>
+
+  <h1 class="hero__title">
+    <span class="line line--a"><span data-split>builtspace.</span></span>
+    <span class="line line--m1"><span data-split>built</span></span>
+    <span class="line line--m2"><span data-split>space.</span></span>
+  </h1>
+
+  <!-- the building, cut out of the same photo, sits above the headline -->
+  <figure class="hero__fg" data-parallax-wrap aria-hidden="true">
+    <picture>
+      <source media="(max-width:900px)" srcset="assets/web/h-dusk-fg-p.webp">
+      <img src="assets/web/h-dusk-fg-w.webp" alt="" data-parallax="-8">
+    </picture>
+  </figure>
+
+  <span class="veil"></span>
+
+  <figure class="spec reveal">
+    <div class="spec__row"><b>Studio</b><span>Built Space</span></div>
+    <div class="spec__row"><b>Discipline</b><span>Architecture · Interiors · Execution</span></div>
+    <div class="spec__row"><b>Based</b><span>Aluva, Kerala</span></div>
+    <div class="spec__row"><b>Delivered</b><span>180+ spaces</span></div>
+    <div class="spec__row"><b>Practice</b><span>Since 2019</span></div>
+  </figure>
+
+  <div class="hero__cols">
+    <p class="reveal">Contemporary minimalism for the Kerala climate: compact plans, deep shade and
+      cross-ventilation, opened up to the landscape through full-height glazing.</p>
+    <p class="reveal">Flexible interiors with concealed service cores let a quiet, modern language
+      sit comfortably against a demanding monsoon site.</p>
+  </div>
+
+  <div class="hero__social">
+    <a href="https://www.instagram.com/builts_pace" target="_blank" rel="noopener" aria-label="Instagram" data-cursor="instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a href="#contact" aria-label="Enquiries" data-cursor="email">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 7 7.3 5.6a1.5 1.5 0 0 0 1.8 0L20.2 7"/></svg>
+    </a>
+  </div>
+
+  <span class="dot" style="left:37%;top:47%"></span>
+  <span class="dot" style="left:58%;top:31%"></span>
+  <span class="dot" style="left:73%;top:61%"></span>
+</section>
+
+<!-- ░░ MARQUEE ░░ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marquee">
+    <span>Architecture</span><em>◆</em><span>Interiors</span><em>◆</em><span>Execution</span><em>◆</em>
+    <span>Turnkey Villas</span><em>◆</em><span>Hospitality</span><em>◆</em><span>Workspaces</span><em>◆</em>
+  </div>
+</div>
+
+<!-- ░░ STATEMENT ░░ -->
+<section class="statement">
+  <p class="statement__text" data-words>
+    A studio built on detail. Built Space blends considered design with on-site precision,
+    so every drawing we hand over is a space we can actually deliver.
+  </p>
+</section>
+
+<!-- ░░ SERVICES ░░ -->
+<section class="bento" id="services">
+  <div class="bento__head reveal">
+    <h2>What we <em>do</em></h2>
+  </div>
+  <div class="bento__grid">
+    <div class="bento__col">
+      <article class="card reveal" data-tilt data-cursor="view">
+        <h3><span>Architectural</span><span>Design</span></h3>
+        <p>Concept to construction drawings — residential, hospitality and commercial.</p>
+        <i class="arrow">↗</i>
+      </article>
+      <article class="card card--light reveal" data-tilt data-cursor="view">
+        <h3><span>Interior</span><span>Detailing</span></h3>
+        <p>Material palettes, joinery and lighting resolved down to the millimetre.</p>
+        <i class="arrow">↗</i>
+      </article>
+      <article class="card reveal" data-tilt data-cursor="view">
+        <h3><span>Turnkey</span><span>Execution</span></h3>
+        <p>One accountable team from site mobilisation to final snag list.</p>
+        <i class="arrow">↗</i>
+      </article>
+      <article class="card reveal" data-tilt data-cursor="view">
+        <h3><span>Project</span><span>Management</span></h3>
+        <p>Budgets, vendors and timelines tracked weekly with a single report.</p>
+        <i class="arrow">↗</i>
+      </article>
+    </div>
+    <figure class="bento__media reveal" data-parallax-wrap>
+      <img src="assets/web/h-pool-lounge.webp" alt="Pool terrace with lounge seating" data-parallax="-14">
+      <figcaption>Terrace study · 2026</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ░░ WORK ░░ -->
+<section class="work" id="work">
+  <div class="work__sticky">
+    <div class="work__head">
+      <h2>Projects</h2>
+      <span class="work__hint">Drag / scroll →</span>
+    </div>
+    <div class="work__track" id="workTrack">
+      <article class="proj" data-cursor="open">
+        <figure data-parallax-wrap><img src="assets/web/h-glow-night.webp" alt="Modern villa glowing at dusk"></figure>
+        <div class="proj__meta"><h3>Glass House</h3><span>Residential · 184 m²</span></div>
+      </article>
+      <article class="proj" data-cursor="open">
+        <figure data-parallax-wrap><img src="assets/web/h-palms.webp" alt="Tropical villa with palms and pitched roofs"></figure>
+        <div class="proj__meta"><h3>Palm Court Villa</h3><span>Residential · Tropical</span></div>
+      </article>
+      <article class="proj" data-cursor="open">
+        <figure data-parallax-wrap><img src="assets/web/h-concrete.webp" alt="Concrete and timber residence"></figure>
+        <div class="proj__meta"><h3>Concrete &amp; Teak</h3><span>Residential · 320 m²</span></div>
+      </article>
+      <article class="proj" data-cursor="open">
+        <figure data-parallax-wrap><img src="assets/photos/villa-exterior.webp" alt="Completed residence, Aluva"></figure>
+        <div class="proj__meta"><h3>Aluva Residence</h3><span>Residential · Completed</span></div>
+      </article>
+      <article class="proj" data-cursor="open">
+        <figure data-parallax-wrap><img src="assets/web/h-balconies.webp" alt="Two-storey residence with deep balconies"></figure>
+        <div class="proj__meta"><h3>Terrace House</h3><span>Residential · Four bedrooms</span></div>
+      </article>
+      <article class="proj proj--cta" data-cursor="all">
+        <a href="#contact"><span>View<br><em>all work</em></span><i>↗</i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ STUDIO ░░ -->
+<section class="why" id="studio">
+  <div class="why__media" data-parallax-wrap>
+    <img src="assets/web/h-hill-trees.webp" alt="Built Space studio project" data-parallax="-10">
+  </div>
+  <div class="why__body">
+    <span class="eyebrow reveal">(Why Built Space)</span>
+    <h2 class="reveal">Drawn once.<br><em>Built right.</em></h2>
+    <div class="why__rows">
+      <div class="row reveal"><b>01</b><div><h4>Design &amp; delivery under one roof</h4><p>No handoff gap between the drawing and the site — the people who design it are the people who sign it off.</p></div></div>
+      <div class="row reveal"><b>02</b><div><h4>Costed from day one</h4><p>Every concept carries a live budget, so the design you fall for is the design you can build.</p></div></div>
+      <div class="row reveal"><b>03</b><div><h4>Detail that survives the site</h4><p>Specifications written for the trades who execute them, not just for the presentation deck.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ PROCESS ░░ -->
+<section class="process" id="process">
+  <div class="process__head reveal">
+    <h2>Three steps to a <em>built space</em></h2>
+  </div>
+  <div class="process__grid">
+    <article class="step reveal"><span class="step__n">1</span><h3>Consult &amp; concept</h3><p>We walk the site, map the brief and return a direction with a realistic budget band.</p></article>
+    <article class="step reveal"><span class="step__n">2</span><h3>Design &amp; documentation</h3><p>Drawings, 3D studies and the full material package — approved before anything is ordered.</p></article>
+    <article class="step reveal"><span class="step__n">3</span><h3>Execution &amp; handover</h3><p>Site supervision, vendor control and a snag-free handover with as-built records.</p></article>
+  </div>
+</section>
+
+<!-- ░░ CTA ░░ -->
+<section class="cta" id="contact">
+  <h2 class="cta__title">
+    <span class="line"><span data-split>LET'S BUILD</span></span>
+    <span class="line"><em data-split>your space</em></span>
+  </h2>
+  <form class="cta__form reveal" id="form" novalidate>
+    <div class="field"><input type="text" name="name" required placeholder=" "><label>Your name</label></div>
+    <div class="field"><input type="email" name="email" required placeholder=" "><label>Email</label></div>
+    <div class="field field--full"><input type="text" name="brief" placeholder=" "><label>Tell us about the project</label></div>
+    <button class="nav__cta nav__cta--big" type="submit" data-magnetic data-cursor="send">Send enquiry <i>→</i></button>
+    <p class="cta__note" id="formNote" role="status"></p>
+  </form>
+</section>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand"><span class="mark mark--xl"><b>built</b>space<i>.</i></span></div>
+    <div class="footer__cols">
+      <div><span>Studio</span><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a></div>
+      <div><span>Social</span><div class="socials">
+        <a href="https://www.instagram.com/builts_pace" target="_blank" rel="noopener" aria-label="Instagram" data-cursor="instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#contact" aria-label="Enquiries" data-cursor="email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 7 7.3 5.6a1.5 1.5 0 0 0 1.8 0L20.2 7"/></svg>
+        </a>
+      </div></div>
+      <div><span>Say hello</span><a href="#contact">hello@builtspace.studio</a><a href="#contact">Book a site visit</a></div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <b id="year">2026</b> Built Space — Architecture · Interiors · Execution</span>
+    <a href="#top" data-link>Back to top ↑</a>
+  </div>
+</footer>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
